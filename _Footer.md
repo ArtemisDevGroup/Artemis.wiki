@@ -1,1 +1,1 @@
-![Artemis](https://github.com/ArtemisDevGroup/Artemis-Resources/blob/main/Text/ArtemisWithLogo.png)
+The Project Artemis components: [Artemis](https://github.com/ArtemisDevGroup/Artemis) - [Artemis-Loader](https://github.com/ArtemisDevGroup/Artemis-Loader) - [Artemis-Installer](https://github.com/ArtemisDevGroup/Artemis-Installer) - [Artemis-Extension-Framework](https://github.com/ArtemisDevGroup/Artemis-Extension-Framework)
