@@ -1,6 +1,6 @@
 # DateTime.Now
 ```cpp
-static DateTime DateTime::Now();
+static DateTime Now();
 ```
 Gets the current local date and time.
 
