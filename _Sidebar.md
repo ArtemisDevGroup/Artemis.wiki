@@ -19,7 +19,6 @@
     <ul>
         <li><a href="MAX_NAME-macro">MAX_NAME macro</a></li>
         <li><a href="MAX_MESSAGE-macro">MAX_MESSAGE macro</a></li>
-        <li><a href="MAX_PATH-macro">MAX_PATH macro</a></li>
         <li><a href="MAX_INVOKE-macro">MAX_INVOKE macro</a></li>
         <li><a href="IN_RANGE-macro">IN_RANGE macro</a></li>
         <li><a href="ARRAYSIZE-macro">ARRAYSIZE macro</a></li>
