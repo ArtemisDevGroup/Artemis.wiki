@@ -57,3 +57,16 @@ The current month.
 WORD wYear;
 ```
 The current year.
+
+## Requirements
+<table>
+    <tr><th></th><th></th></tr>
+    <tr>
+        <th>Header</th>
+        <th>DateTime.h</th>
+    </tr>
+    <tr>
+        <th>Assembly</th>
+        <th>Artemis-API.lib</th>
+    </tr>
+</table>

@@ -19,3 +19,16 @@ int main() {
     printf("[%00hu:%00hu:%00hu]", time.wHours, time.wMinutes, time.wSeconds); // Will print the system time as following: [hh:mm:ss]
 }
 ```
+
+## Requirements
+<table>
+    <tr><th></th><th></th></tr>
+    <tr>
+        <th>Header</th>
+        <th>DateTime.h</th>
+    </tr>
+    <tr>
+        <th>Assembly</th>
+        <th>Artemis-API.lib</th>
+    </tr>
+</table>
