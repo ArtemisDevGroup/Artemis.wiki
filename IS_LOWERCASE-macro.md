@@ -27,9 +27,7 @@ int main() {
     IS_LOWERCASE(L'a'); // Resolves to true.
     IS_LOWERCASE('A'); // Resolves to false.
     IS_LOWERCASE('2'); // Non letter, always resolves to false.
-
-    CHAR szBuffer[MAX_MESSAGE];
-    IS_LOWERCASE(szBuffer); // Error: Cannot compare entire string.
+    IS_LOWERCASE("abc"); // Error: Cannot compare entire string.
 }
 ```
 

@@ -27,9 +27,7 @@ int main() {
     IS_UPPERCASE(L'A'); // Resolves to true.
     IS_UPPERCASE('a'); // Resolves to false.
     IS_UPPERCASE('2'); // Non letter, always resolves to false.
-
-    CHAR szBuffer[MAX_MESSAGE];
-    IS_UPPERCASE(szBuffer); // Error: Cannot compare entire string.
+    IS_UPPERCASE("ABC"); // Error: Cannot compare entire string.
 }
 ```
 
