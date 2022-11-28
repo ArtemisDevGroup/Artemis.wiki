@@ -1,11 +1,12 @@
-# IS_LOWERCASE
+Checks if a character is a lowercase character.
+
+## Syntax
 ```cpp
 #define IS_LOWERCASE(c) IN_RANGE(c, 'a', 'z')
 ```
 ```cpp
 BOOL IS_LOWERCASE(char | wchar_t c);
 ```
-Checks if a character is a lowercase character.
 
 ## Parameters
 `c`  

@@ -1,11 +1,12 @@
-# HI_NIBBLE
+Gets the upper 4 bits of a byte.
+
+## Syntax
 ```cpp
 #define HI_NIBBLE(b) (((b) >> 4) & 0x0F)
 ```
 ```cpp
 BYTE HI_NIBBLE(BYTE b);
 ```
-Gets the upper 4 bits of a byte.
 
 ## Parameters
 `b`  

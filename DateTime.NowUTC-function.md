@@ -1,8 +1,9 @@
-# DateTime.NowUTC
+Gets the current system/UTC date and time.
+
+## Syntax
 ```cpp
 static DateTime NowUTC();
 ```
-Gets the current system/UTC date and time.
 
 ## Returns
 A [DateTime](DateTime-class) object with it's fields set to the current system date and time.

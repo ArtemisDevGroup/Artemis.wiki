@@ -1,4 +1,3 @@
-# DateTime
 Used for retrieving the current date and time from the system.
 
 ## Methods

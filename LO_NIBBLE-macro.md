@@ -1,11 +1,12 @@
-# LO_NIBBLE
+Gets the lower 4 bits of a byte.
+
+## Syntax
 ```cpp
 #define LO_NIBBLE(b) (b & 0x0F)
 ```
 ```cpp
 BYTE LO_NIBBLE(BYTE b);
 ```
-Gets the lower 4 bits of a byte.
 
 ## Parameters
 `b`  

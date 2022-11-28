@@ -1,8 +1,9 @@
-# DateTime.Now
+Gets the current local date and time.
+
+## Syntax
 ```cpp
 static DateTime Now();
 ```
-Gets the current local date and time.
 
 ## Returns
 A [DateTime](DateTime-class) object with it's fields set to the current local date and time.

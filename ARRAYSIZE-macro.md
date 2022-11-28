@@ -1,11 +1,12 @@
-# ARRAYSIZE
+Gets the number of elements in an array.
+
+## Syntax
 ```cpp
 #define ARRAYSIZE(a) (sizeof(a) / sizeof(a[0]))
 ```
 ```cpp
 int ARRAYSIZE(T a[]);
 ```
-Gets the number of elements in an array.
 
 ## Parameters
 `a`  

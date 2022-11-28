@@ -1,11 +1,12 @@
-# IS_UPPERCASE
+Checks if a character is an uppercase character.
+
+## Syntax
 ```cpp
 #define IS_UPPERCASE(c) IN_RANGE(c, 'A', 'Z')
 ```
 ```cpp
 BOOL IS_UPPERCASE(char | wchar_t c);
 ```
-Checks if a character is an uppercase character.
 
 ## Parameters
 `c`  

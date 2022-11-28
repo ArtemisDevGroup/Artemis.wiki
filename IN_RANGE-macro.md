@@ -1,11 +1,12 @@
-# IN_RANGE
+Checks if a value is in the range of two other values.
+
+## Syntax
 ```cpp
 #define IN_RANGE(n, lo, hi) ((n >= lo) && (n <= hi))
 ```
 ```cpp
 BOOL IN_RANGE(T n, T lo, T hi) // T = Comparable type.
 ```
-Checks if a value is in the range of two other values.
 
 ## Parameters
 `n`  
